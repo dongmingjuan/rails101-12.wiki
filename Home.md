@@ -18,6 +18,6 @@ Welcome to the rails101-12 wiki!
 ```
 备注：
 1）
-`group.url_address`如果填入： `account/posts/`, 就会跳转到account_posts 的首页。
+`group.url_address`如果填入： `account/posts/`, 就会跳转到account_posts 的首页。 或者写成 `http://localhost:3000/account/posts`
 2）
 `group.url_address`如果填入： `https://####`, 就会跳转到外网。
